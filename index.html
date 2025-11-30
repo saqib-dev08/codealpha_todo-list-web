@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal To-Do</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="auth-section">
+            <h2 id="auth-title">Login</h2>
+            <input type="text" id="username-input" placeholder="Username">
+            <input type="password" id="password-input" placeholder="Password">
+            <button id="auth-btn" onclick="handleAuth()">Login</button>
+            <span class="link" id="toggle-auth" onclick="toggleAuthMode()">Don't have an account? Sign Up</span>
+            <p id="auth-msg" style="color: var(--danger); font-size: 0.8rem;"></p>
+        </div>
+
+        <div id="app-section" class="hidden">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                <h3 id="welcome-msg">My Tasks</h3>
+                <button onclick="logout()" style="width: auto; padding: 5px 10px; background: var(--danger);">Logout</button>
+            </div>
+            
+            <div style="display: flex; gap: 5px;">
+                <input type="text" id="todo-input" placeholder="Add a new task...">
+                <button onclick="addTodo()" style="width: auto;">+</button>
+            </div>
+
+            <ul id="todo-list">
+                </ul>
+        </div>
+    </div>
+
+ 
+</body>
+<script src="app.js"></script>
+</html>
